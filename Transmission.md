@@ -17,7 +17,7 @@ A lot of Messages will contain additional, partially optional, information, such
 | 3           | ILIVE       | Indicates the Client/User is still active/alive      | T,T-        | 200 400 401 500 503   |
 | 4           | STAT        | Checks for information of the Server                 |             | 200+R 400 401 404 503 |
 
-## Notes:
+## Notes
 In the Occurence that the User is to be assumed as Deceased or Unavailable, a last AUDIT Message should be sent *BEFORE* the SIGN message, as the AUDIT Message contains the valuable information and set the Time for the next expected Message relatively short
 
 # Examples
