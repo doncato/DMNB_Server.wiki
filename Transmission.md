@@ -7,14 +7,14 @@ At the moment these Types of Messages are thought to be used and useful.
 The type of the given POST Message is given by a Header called `Notification-Type` which value (called Type-ID) is numerical,
 the Server responds with one of the described return status codes
 
-A lot of Messages will contain additional, partially optional, information, such as a Timestamp [T], Location [L], and Time since/till last/next interaction [T+]/[T-] or other [O], specified below:
+A lot of Messages will contain additional, partially optional, information, such as a Timestamp [T], Location [L], and Time since/till last/next interaction [Tp]/[Td] or other [O], specified below:
 
 | Type-ID     | Name        | Function                                             | Body        | Returns               |
 | ----------- | ----------- | ---------------------------------------------------- | ----------- | --------------------- |
 | 0           | TEST        | Tests if a Beacon Signal would work                  |             | 200 400 401 500 503   | 
-| 1           | AUDIT       | Sends a Payload to the Server which should be Logged | T,L,T+,T-,O | 200 400 401 500 503   |
-| 2           | SIGN        | Signals the unavailability of the User               | T,T+        | 200 400 401 500 503   |
-| 3           | ILIVE       | Indicates the Client/User is still active/alive      | T,T-        | 200 400 401 500 503   |
+| 1           | AUDIT       | Sends a Payload to the Server which should be Logged | T,L,Tp,Td,O | 200 400 401 500 503   |
+| 2           | SIGN        | Signals the unavailability of the User               | T,Tp        | 200 400 401 500 503   |
+| 3           | ILIVE       | Indicates the Client/User is still active/alive      | T,Td        | 200 400 401 500 503   |
 | 4           | STAT        | Checks for information of the Server                 |             | 200+R 400 401 404 503 |
 
 ## Notes
@@ -45,8 +45,8 @@ Notification-Type: 1
 ---
 {
    "T": <Unix Timestamp>,
-   "T+": <Seconds Since Last Interaction/SignOfLife>,
-   "T-": <Seconds until the next Message to be expected by the Server>,
+   "Tp": <Seconds Since Last Interaction/SignOfLife>,
+   "Td": <Seconds until the next Message to be expected by the Server>,
    "L": [<Latitude>, <Longitude>],
    "O": {
    // These are just Examples anything useful can be used here.
@@ -71,7 +71,7 @@ Notification-Type: 2
 ---
 {
    "T": <Unix Timestamp>,
-   "T-": <Seconds Since Last Interaction/SignOfLife>
+   "Td": <Seconds Since Last Interaction/SignOfLife>
 }
 ```
 ```
@@ -84,7 +84,7 @@ Notification-Type: 3
 ---
 {
    "T": <Unix Timestamp>,
-   "T-": <Seconds until the next Message to be expected by the Server>,
+   "Td": <Seconds until the next Message to be expected by the Server>,
 }
 ```
 
