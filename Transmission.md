@@ -26,19 +26,21 @@ In the Occurence that the User is to be assumed as Deceased or Unavailable, a la
 
 ### Requests
 ```
-POST /<your_token> HTTP/1.1
+POST / HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
+Auth: <your_token>
 Notification-Type: 0
 ---
 {}
 ```
 ```
-POST /<your_token> HTTP/1.1
+POST / HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
+Auth: <your_token>
 Notification-Type: 1
 ---
 {
@@ -60,10 +62,11 @@ Notification-Type: 1
 }
 ```
 ```
-POST /<your_token> HTTP/1.1
+POST / HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
+Auth: <your_token>
 Notification-Type: 2
 ---
 {
@@ -72,10 +75,11 @@ Notification-Type: 2
 }
 ```
 ```
-POST /<your_token> HTTP/1.1
+POST / HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
+Auth: <your_token>
 Notification-Type: 3
 ---
 {
@@ -91,10 +95,11 @@ Notification-Type: 3
 
 ### Requests
 ```
-POST /<your_token> HTTP/1.1
+POST / HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
+Auth: <your_token>
 Notification-Type: 4
 ---
 {}
