@@ -7,7 +7,7 @@ At the moment these Types of Messages are thought to be used and useful.
 The type of the given POST Message is given by a Header called `Notification-Type` which value (called Type-ID) is numerical,
 the Server responds with one of the described return status codes
 
-A lot of Messages will contain additional, partially optional, information, such as a Timestamp [T], Location [L], and Time since/till last/next interaction [Tp]/[Td] or other [O], specified below:
+A lot of Messages will contain additional, partially optional, information, such as a Epoch Timestamp [T], Location [L], and seconds since/till last/next interaction [Tp]/[Td] or other [O], specified below:
 
 | Type-ID     | Name        | Function                                             | Body        | Returns               |
 | ----------- | ----------- | ---------------------------------------------------- | ----------- | --------------------- |
