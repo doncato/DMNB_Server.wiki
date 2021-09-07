@@ -20,6 +20,16 @@ A lot of Messages will contain additional, partially optional, information, such
 ## Notes
 In the Occurence that the User is to be assumed as Deceased or Unavailable, a last AUDIT Message should be sent *BEFORE* the SIGN message, as the AUDIT Message contains the valuable information and set the Time for the next expected Message relatively short
 
+# Request Body
+The Request Body can have different fields. The following are the required data Types for each field.
+| Field Name [Key] | Value              |
+| ---------------- | ------------------ |
+| T                | INT                |
+| Tp               | INT                |
+| Td               | INT                |
+| L                | [STRING]           |
+| O                | {STRING: [STRING]} |
+
 # Examples
 
 ## Requests with No Special Answer [0-3]
