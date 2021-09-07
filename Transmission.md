@@ -14,7 +14,7 @@ A lot of Messages will contain additional, partially optional, information, such
 | 0           | TEST        | Tests if a Beacon Signal would work                  |             | 200 400 401 500 503   | 
 | 1           | AUDIT       | Sends a Payload to the Server which should be Logged | T,L,Tp,Td,O | 200 400 401 500 503   |
 | 2           | SIGN        | Signals the unavailability of the User               | T,Tp        | 200 304 400 401 500 503   |
-| 3           | ILIVE       | Indicates the Client/User is still active/alive      | T,Td        | 200 400 401 405 500 503   |
+| 3           | ILIVE       | Indicates the Client/User is still active/alive      | T,Td        | 200 400 401 409 500 503   |
 | 4           | STAT        | Checks for information of the Server                 |             | 200+R 400 401 404 503 |
 
 ## Notes
