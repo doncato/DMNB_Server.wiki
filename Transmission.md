@@ -57,15 +57,15 @@ Notification-Type: 1
    "T": <Unix Timestamp>,
    "Tp": <Seconds Since Last Interaction/SignOfLife>,
    "Td": <Seconds until the next Message to be expected by the Server>,
-   "L": [<Latitude>, <Longitude>],
+   "L": ["<Latitude>", "<Longitude>"],
    "O": {
    // These are just Examples anything useful can be used here.
-      "WIFI": [<Detected WIFI Networks>],
-      "BT": [<Detected Bluetooth Devices>],
-      "NET": [<Connected Cellphone/Transmission Tower>],
-      "BPM": <Pulse of the User>,
-      "O2": <Oxygen Concentration>,
-      "BATT": <Battery Status>,
+      "WIFI": ["<Detected WIFI Networks>", ...],
+      "BT": ["<Detected Bluetooth Devices>", ...],
+      "NET": ["<Connected Cellphone/Transmission Tower>", ...],
+      "BPM": ["<Pulse of the User>", ...],
+      "O2": ["<Oxygen Concentration>", ...],
+      "BATT": ["<Battery Status>", ...],
       ...
    },
 
