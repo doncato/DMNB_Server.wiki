@@ -22,13 +22,13 @@ In the Occurence that the User is to be assumed as Deceased or Unavailable, a la
 
 # Request Body
 The Request Body can have different fields. The following are the required data Types for each field.
-| Field Name [Key] | Value              |
-| ---------------- | ------------------ |
-| T                | INT                |
-| Tp               | INT                |
-| Td               | INT                |
-| L                | [STRING]           |
-| O                | {STRING: [STRING]} |
+| Field Name [Key] | Value              | Description                                     | Limitations |
+| ---------------- | ------------------ | ----------------------------------------------- | ----------- |
+| T                | INT                | Current time as UNIX timestamp                  | Can't be in the future |
+| Tp               | INT                | Seconds since last message                      | / |
+| Td               | INT                | Seconds till the next message shall be expected | / |
+| L                | [STRING]           | Geo Location                                    | / |
+| O                | {STRING: [STRING]} | Miscellaneous Information                       | / |
 
 # Examples
 
