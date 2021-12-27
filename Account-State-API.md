@@ -1,10 +1,11 @@
 # Info
-The Information between Client and Server or Server and Server is shared by basic Http-POST requests containing the Payload or Data as JSON in the Body
+The Information of the current state of an account is shared by basic Http-POST requests containing the Payload or Data as JSON in the Body
+To update the state of an account the `/api` endpoint is used
 
 # Types of Messages
 At the moment these Types of Messages are thought to be used and useful.
 
-The type of the given POST Message is given by a Header called `Notification-Type` which value (called Type-ID) is numerical,
+The type of the given POST Message is given by a Header called `Message-Type` which value (called Type-ID) is numerical,
 the Server responds with one of the described return status codes
 
 A lot of Messages will contain additional, partially optional, information, such as a Epoch Timestamp [T], Location [L], and seconds since/till last/next interaction [Tp]/[Td] or other [O], specified below:
@@ -18,7 +19,7 @@ A lot of Messages will contain additional, partially optional, information, such
 | 4           | STAT        | Checks for information of the Server                 |             | 200+R 400 401 404 503 |
 
 ## Notes
-In the Occurence that the User is to be assumed as Deceased or Unavailable, a last AUDIT Message should be sent *BEFORE* the SIGN message, as the AUDIT Message contains the valuable information and set the Time for the next expected Message relatively short
+In the occurence that the User is to be assumed as Deceased or Unavailable, a last AUDIT Message should be sent *BEFORE* the SIGN message, as the AUDIT Message contains the valuable information and set the Time for the next expected Message relatively short
 
 # Request Body
 The Request Body can have different fields. The following are the required data Types for each field.
@@ -36,22 +37,22 @@ The Request Body can have different fields. The following are the required data 
 
 ### Requests
 ```
-POST / HTTP/1.1
+POST /api HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
-Auth: <your_token>
-Notification-Type: 0
+Auth-Token: <your_token>
+Message-Type: 0
 ---
 {}
 ```
 ```
-POST / HTTP/1.1
+POST /api HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
-Auth: <your_token>
-Notification-Type: 1
+Auth-Token: <your_token>
+Message-Type: 1
 ---
 {
    "T": <Unix Timestamp>,
@@ -72,12 +73,12 @@ Notification-Type: 1
 }
 ```
 ```
-POST / HTTP/1.1
+POST /api HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
-Auth: <your_token>
-Notification-Type: 2
+Auth-Token: <your_token>
+Message-Type: 2
 ---
 {
    "T": <Unix Timestamp>,
@@ -85,12 +86,12 @@ Notification-Type: 2
 }
 ```
 ```
-POST / HTTP/1.1
+POST /api HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
-Auth: <your_token>
-Notification-Type: 3
+Auth-Token: <your_token>
+Message-Type: 3
 ---
 {
    "T": <Unix Timestamp>,
@@ -105,12 +106,12 @@ Notification-Type: 3
 
 ### Requests
 ```
-POST / HTTP/1.1
+POST /api HTTP/1.1
 Host: example.com
 Content-Type: application/json
 
-Auth: <your_token>
-Notification-Type: 4
+Auth-Token: <your_token>
+Message-Type: 4
 ---
 {}
 ```
