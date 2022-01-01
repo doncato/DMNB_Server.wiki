@@ -1,6 +1,6 @@
 # Info
 The Information of the current state of an account is shared by basic Http-POST requests containing the Payload or Data as JSON in the Body
-To update the state of an account the `/api` endpoint is used
+To update the state of an account the `/api/infos` endpoint is used
 
 # Types of Messages
 At the moment these Types of Messages are thought to be used and useful.
