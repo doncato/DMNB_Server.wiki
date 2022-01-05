@@ -122,10 +122,10 @@ Message-Type: 4
     "status": 200,
     "content": {
         "Status": {
-             "Hostname": "Yinga",
-             "Description": "",
+             "Hostname": "A PC",
+             "Description": "Running DMNB",
              "Account": "foo@example.com",
-             "Uptime":1,
+             "Uptime": 1,
              "Maintenace": -1
         }
     }
