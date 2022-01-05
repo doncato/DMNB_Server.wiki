@@ -3,10 +3,10 @@ Normally the server sends a HTTP Response to every Request it receives. Dependin
 ```
 {
     "status": 200,
-    "data": "Ok"
+    "content": {"Message": "Ok"}
 }
 ```
-...where the value of `status` is the same HTTP Response code as the response has as an integer; and the value of `data` usually contains a message or valuable information (e.g. the created user during the registration process).
+...where the value of `status` is the same HTTP Response code as the response has as an integer; and the value of `data` usually contains valuable information (like a small message or description)
 
 # Response Codes
 * 200 - OK: Indicates the Request was accepted by the server, and appropriate actions have been taken.
