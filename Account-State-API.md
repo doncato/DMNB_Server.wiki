@@ -119,11 +119,16 @@ Message-Type: 4
 ### Responses
 ```
 {
-   "Hostname": <Hostname of the Server>,
-   "Description": <Description of the Server>,
-   "Account": <Your Email Address for the settings>,
-   "Uptime": <Seconds the Server Application is Running>,
-   "Maintenance": <Seconds until the next scheduled Maintenance>
+    "status": 200,
+    "content": {
+        "Status": {
+             "Hostname": "Yinga",
+             "Description": "",
+             "Account": "foo@example.com",
+             "Uptime":1,
+             "Maintenace": -1
+        }
+    }
 }
 ```
 
