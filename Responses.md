@@ -1,7 +1,14 @@
 # Info
-The Server can respond to a Request in different ways, this is a complete list of Responses of the Server:
+Normally the server sends a HTTP Response to every Request it receives. Depending on the outcome of the request the response can be different, the use of the different HTTP Resonse codes are described below. Furthermore every response will contain a JSON Payload in it's body wich will look something like this:
+```
+{
+    "status": 200,
+    "data": "Ok"
+}
+```
+...where the value of `status` is the same HTTP Response code as the response has as an integer; and the value of `data` usually contains a message or valuable information (e.g. the created user during the registration process).
 
-# Responses
+# Response Codes
 * 200 - OK: Indicates the Request was accepted by the server, and appropriate actions have been taken.
 * 304 - Not Modified: Indicates the Request was accepted, but no actions are necessary as nothing new has been reported
 * 400 - Bad Request: The Request could not be understood by the server.
