@@ -131,5 +131,5 @@ Message-Type: 4
     }
 }
 ```
-OR
+or one of the following: 
 `400` `401` `500` `503`
